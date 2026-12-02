@@ -5,12 +5,22 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CodexWiki 宣传图 — 把知识放在自己的服务器上</title>
 <meta name="description" content="CodexWiki 16 项能力全览：页面、修订、评论、搜索、多语言、权限、审核、API、扩展、三种存储、密钥保管与安全基线。开源、自托管、纯 PHP。">
+<link rel="canonical" href="https://codexwiki.github.io/promo.html">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="CodexWiki">
+<meta property="og:url" content="https://codexwiki.github.io/promo.html">
 <meta property="og:title" content="CodexWiki — 把知识放在自己的服务器上">
 <meta property="og:description" content="16 项能力逐项说明，含密钥保管与声明。开源、自托管、纯 PHP Wiki 引擎。">
 <meta property="og:image" content="https://aka.doubaocdn.com/s/Ncluj6ZFUW">
+<meta property="og:image:width" content="3840">
+<meta property="og:image:height" content="2160">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="CodexWiki — 把知识放在自己的服务器上">
+<meta name="twitter:description" content="16 项能力逐项说明，含密钥保管与声明。开源、自托管、纯 PHP Wiki 引擎。">
 <meta name="twitter:image" content="https://aka.doubaocdn.com/s/Ncluj6ZFUW">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"CodexWiki","applicationCategory":"DeveloperApplication","operatingSystem":"Linux, Windows, macOS","softwareVersion":"1.0.0-beta.53","license":"https://www.gnu.org/licenses/gpl-3.0.html","codeRepository":"https://github.com/CodexWiki/CodexWiki","url":"https://codexwiki.github.io/promo.html","image":"https://aka.doubaocdn.com/s/Ncluj6ZFUW","description":"轻量、可加密、文件优先的开源 PHP Wiki 引擎，支持文件、SQLite 与 MySQL 存储。"}
+</script>
 <style>
 :root{--bg:#070b14;--panel:#0f1828;--text:#e8eefc;--muted:#8fa4bf;--line:rgba(148,163,184,.2);--accent:#5eead4}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans SC",sans-serif}
@@ -24,9 +34,13 @@ header{padding:24px 0;border-bottom:1px solid var(--line)}
 .eyebrow{font-size:12px;letter-spacing:.16em;color:var(--accent);font-weight:700;text-transform:uppercase}
 h1{font-size:clamp(32px,5vw,58px);line-height:1.08;letter-spacing:-.04em;margin:12px 0 14px;background:linear-gradient(100deg,#fff,#dbeafe 50%,#5eead4);-webkit-background-clip:text;background-clip:text;color:transparent}
 .lead{font-size:17px;color:var(--muted);max-width:900px;margin:0 0 24px}
-.actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
 .btn{display:inline-flex;align-items:center;padding:10px 16px;border-radius:8px;border:1px solid var(--line);background:#111c30;color:var(--text);font-size:14px;font-weight:700;cursor:pointer}
 .btn.primary{background:var(--accent);border-color:var(--accent);color:#062018}
+.share-title{font-size:12px;letter-spacing:.14em;color:#7186a3;text-transform:uppercase;margin:0 0 8px}
+.share-row{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
+.share-row a,.share-row button{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border-radius:7px;border:1px solid var(--line);background:#0c1524;color:#b9cce3;font-size:12px;font-weight:650;cursor:pointer}
+.share-row a:hover,.share-row button:hover{border-color:rgba(94,234,212,.5);color:#fff;text-decoration:none}
 .share{display:none;margin:0 0 20px;padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--panel);color:#c7d7e8;font-size:14px;line-height:1.6}
 .poster{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--panel);margin:10px 0 34px}
 .poster img{display:block;width:100%;height:auto}
@@ -49,7 +63,18 @@ footer{padding:26px 0 40px;border-top:1px solid var(--line);color:var(--muted);f
 <a class="btn" href="https://github.com/CodexWiki/CodexWiki/releases">下载纯净版</a>
 <button class="btn" id="copyBtn" type="button">复制分享文案</button>
 </div>
-<div class="share" id="shareBox">CodexWiki：把知识放在自己的服务器上。开源、自托管、纯 PHP Wiki，支持文件 / SQLite / MySQL，含修订、评论、多语言、权限与审核。GitHub：https://github.com/CodexWiki/CodexWiki</div>
+<div class="share-title">分享到</div>
+<div class="share-row">
+<a data-share="x" href="#" target="_blank" rel="noopener">X / Twitter</a>
+<a data-share="facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+<a data-share="reddit" href="#" target="_blank" rel="noopener">Reddit</a>
+<a data-share="telegram" href="#" target="_blank" rel="noopener">Telegram</a>
+<a data-share="weibo" href="#" target="_blank" rel="noopener">微博</a>
+<a data-share="qzone" href="#" target="_blank" rel="noopener">QQ空间</a>
+<a data-share="hn" href="#" target="_blank" rel="noopener">Hacker News</a>
+<button id="copyLink" type="button">复制链接</button>
+</div>
+<div class="share" id="shareBox">CodexWiki：把知识放在自己的服务器上。开源、自托管、纯 PHP Wiki，支持文件 / SQLite / MySQL，含修订、评论、多语言、权限与审核。GitHub：https://github.com/CodexWiki/CodexWiki 宣传页：https://codexwiki.github.io/promo.html</div>
 </section>
 <div class="poster"><a href="https://aka.doubaocdn.com/s/Ncluj6ZFUW" target="_blank" rel="noopener"><img src="https://aka.doubaocdn.com/s/Ncluj6ZFUW" alt="CodexWiki 16 项能力全功能详述宣传图"></a></div>
 <section class="meta">
@@ -60,8 +85,22 @@ footer{padding:26px 0 40px;border-top:1px solid var(--line);color:var(--muted);f
 </main>
 <footer><div class="wrap">CodexWiki · 开源 PHP Wiki 引擎 · <a href="https://github.com/CodexWiki/CodexWiki">github.com/CodexWiki/CodexWiki</a></div></footer>
 <script>
-const btn=document.getElementById('copyBtn'),box=document.getElementById('shareBox');
-btn.addEventListener('click',async()=>{box.style.display='block';try{await navigator.clipboard.writeText(box.textContent.trim());btn.textContent='已复制';}catch(e){btn.textContent='请手动复制';}setTimeout(()=>btn.textContent='复制分享文案',2200);});
+const pageUrl=encodeURIComponent(location.href);
+const shareText=encodeURIComponent('CodexWiki：把知识放在自己的服务器上。开源、自托管、纯 PHP Wiki。');
+const targets={
+ x:'https://twitter.com/intent/tweet?text='+shareText+'&url='+pageUrl,
+ facebook:'https://www.facebook.com/sharer/sharer.php?u='+pageUrl,
+ reddit:'https://www.reddit.com/submit?url='+pageUrl+'&title='+encodeURIComponent('CodexWiki — 把知识放在自己的服务器上'),
+ telegram:'https://t.me/share/url?url='+pageUrl+'&text='+shareText,
+ weibo:'https://service.weibo.com/share/share.php?url='+pageUrl+'&title='+shareText,
+ qzone:'https://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url='+pageUrl+'&title='+shareText,
+ hn:'https://news.ycombinator.com/submitlink?u='+pageUrl+'&t='+encodeURIComponent('CodexWiki — lightweight self-hosted PHP wiki')
+};
+document.querySelectorAll('[data-share]').forEach(a=>{a.href=targets[a.dataset.share]||'#';});
+const shareBox=document.getElementById('shareBox');
+async function copy(text,btn,label){try{await navigator.clipboard.writeText(text);btn.textContent='已复制';}catch(e){shareBox.style.display='block';btn.textContent='请手动复制';}setTimeout(()=>btn.textContent=label,2200);}
+document.getElementById('copyBtn').addEventListener('click',e=>{shareBox.style.display='block';copy(shareBox.textContent.trim(),e.currentTarget,'复制分享文案');});
+document.getElementById('copyLink').addEventListener('click',e=>copy(location.href,e.currentTarget,'复制链接'));
 </script>
 </body>
 </html>
